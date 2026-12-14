@@ -16,7 +16,7 @@ local Camera = Workspace.CurrentCamera
 -- JANELA PRINCIPAL (RAYFIELD GEN2)
 -- ==========================================
 local Window = Rayfield:CreateWindow({
-    name = "Hub Teste • Delta",
+    name = "Orvex",
     subtitle = "Mobile & PC",
     sidebarLayout = true,
     theme = "default"
@@ -301,7 +301,7 @@ local connPromptHold = nil
 
 TabFarm:CreateToggle({
     name = "Clique Instantâneo",
-    description = "Remove o tempo de segurar nos ProximityPrompts.",
+    description = "Remove o tempo de segurar nos Prompts.",
     value = false,
     callback = function(state)
         cliqueInstantaneoAtivo = state
@@ -349,7 +349,7 @@ end
 
 TabFarm:CreateToggle({
     name = "Auto Lockpick",
-    description = "Destrava automaticamente quando a agulha entra na zona laranja.",
+    description = "Destrava automaticamente quando a agulha entra na zona verde",
     value = false,
     callback = function(state)
         autoLockpickAtivo = state
@@ -398,7 +398,7 @@ TabFarm:CreateSlider({
 
 TabFarm:CreateToggle({
     name = "Auto Caixa (ATM)",
-    description = "Ignora caixas queimados, planta bomba, espera explosão e pega TODO dinheiro no raio.",
+    description = "Não está 100% funcional, tem dois/três erros para serem corrigidos.",
     value = false,
     callback = function(state)
         autoCaixaAtivo = state
@@ -523,7 +523,7 @@ TabFarm:CreateToggle({
 
 TabFarm:CreateButton({
     name = "Pegar Todo Dinheiro no Raio Agora",
-    description = "Teleporta e dispara simultaneamente todos os prompts de DinheiroNoChao próximos.",
+    description = "Beta, não sei se implementarei.",
     callback = function()
         local hrp = getHRP()
         if not hrp then return end
@@ -736,7 +736,7 @@ TabVisual:CreateToggle({
 local espAtmAtivo = false
 TabVisual:CreateToggle({
     name = "ESP Caixa (ATM)",
-    description = "Mostra os caixas carregados em workspace.Crimes.ATMs.",
+    description = "Mostra os caixas.",
     value = false,
     callback = function(state)
         espAtmAtivo = state
@@ -766,7 +766,7 @@ TabVisual:CreateToggle({
 local espMotoAtivo = false
 TabVisual:CreateToggle({
     name = "ESP Moto",
-    description = "Mostra as motos carregadas em workspace.MotosDaCidade.",
+    description = "Mostra as motos..",
     value = false,
     callback = function(state)
         espMotoAtivo = state
